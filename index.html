@@ -7,7 +7,16 @@
     <title>the-pet-api</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <input type="text" id="buscador" placeholder="buscar" />
+    <input type="number" id="cantidad" placeholder="cantidad" value="9" />
+    <button id="anterior">anterior</button>
+    <button id="siguiente">siguiente</button>
+    <select id="orden">
+      <option value="ASC">Ascendente</option>
+      <option value="DESC">Descendente</option>
+    </select>
+    <ul id="lista"></ul>
+
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
